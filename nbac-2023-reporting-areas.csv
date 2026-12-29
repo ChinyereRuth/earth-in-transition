@@ -1,0 +1,14 @@
+category,source_codes,2023_area_ha,share_of_national_pct,2023_rank_1980_2025,mapped_on_province_map
+Québec,QC,4264231.801941,28.818506,1,True
+Northwest Territories,NT,3477103.237532,23.498938,1,True
+British Columbia,BC,2213186.135976,14.957141,1,True
+Alberta,AB,2083349.828195,14.079682,1,True
+Saskatchewan,SK,1090550.698422,7.370153,7,True
+Parks Canada,PC,785143.876607,5.306155,1,False
+Ontario,ON,353167.817323,2.386777,8,True
+Yukon,YT,334105.892847,2.257952,3,True
+Manitoba,MB,143262.950135,0.968199,22,True
+Maritimes,NB+NS+PE,22017.980939,0.148802,2,True
+Newfoundland & Labrador,NL,19676.919310,0.132980,19,True
+National Defence,DND,7228.322347,0.048850,9,False
+Nunavut,NU,3827.162255,0.025865,3,True
